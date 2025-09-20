@@ -46,7 +46,7 @@ Une **analyse comparative** permet d’évaluer l’efficacité de ces modèles.
 ---
 
 ## 🏆 **Auteurs**  
-👤 **King Rahman Moctarr Basiru**  
+👤 **Aline Pevoubou**  
 👨‍🏫 **PhD Nisrine ZOUGAGH**  
 
 📌 **Projet réalisé dans le cadre du cours Visualisation de données**  
